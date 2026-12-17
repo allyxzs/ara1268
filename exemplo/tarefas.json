@@ -1,0 +1,39 @@
+{
+  "tasks": [
+    {
+      "title": "Weekly report",
+      "team": "Ops",
+      "frequency_days": 7,
+      "last_done_days_ago": 9,
+      "minutes": 45
+    },
+    {
+      "title": "Shift schedule",
+      "team": "People",
+      "frequency_days": 14,
+      "last_done_days_ago": 12,
+      "minutes": 90
+    },
+    {
+      "title": "Reminder digest",
+      "team": "Support",
+      "frequency_days": 1,
+      "last_done_days_ago": 1,
+      "minutes": 15
+    },
+    {
+      "title": "Invoice check",
+      "team": "Finance",
+      "frequency_days": 30,
+      "last_done_days_ago": 10,
+      "minutes": 60
+    },
+    {
+      "title": "Onboarding checklist",
+      "team": "People",
+      "frequency_days": 7,
+      "last_done_days_ago": 3,
+      "minutes": 40
+    }
+  ]
+}
